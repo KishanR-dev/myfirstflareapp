@@ -5,6 +5,7 @@
 ## Contract Address  
 **0x66A51288fC74CbfC46037969cbCdf6064775c3dC**  
 Explorer: https://coston2-explorer.flare.network/address/0x66A51288fC74CbfC46037969cbCdf6064775c3dC
+<img width="1352" height="767" alt="image" src="https://github.com/user-attachments/assets/1477987f-ba53-4d8b-8436-c23e8d5d902f" />
 
 ---
 
